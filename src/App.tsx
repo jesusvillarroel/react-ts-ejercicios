@@ -3,6 +3,8 @@ import { Home } from './pages/Home';
 import { MarcoEjercicio } from './layout/MarcoEjercicio';
 import { Ejercicio1Fondo } from './components/Ejercicio1Fondo';
 import { Contador } from './components/Contador';
+import { Lista } from './components/Lista';
+import { Buscador } from './components/Buscador';
 
 export function App() {
   return (
@@ -35,7 +37,33 @@ export function App() {
             </MarcoEjercicio>
           }
         />
+        <Route
+          path="/ejercicio-3"
+          element={
+            <MarcoEjercicio
+              numero={3}
+              titulo="Lista de Tareas"
+              descripcion="Lista de tareas Dinamicas ."
+            >
+              <Lista/>
+            </MarcoEjercicio>
+          }
+        />
+        <Route
+          path='/ejercicio-4'
+          element={
+            <MarcoEjercicio
+            numero={3}
+            titulo='Buscador en tiempo Real'
+            descripcion='Realiza busqueda en tiempo real si recargar la pagina'>
+              <Buscador/>
+
+            </MarcoEjercicio>
+          }
+        />
       </Routes>
+      
+      
     </main>
   );
 }
