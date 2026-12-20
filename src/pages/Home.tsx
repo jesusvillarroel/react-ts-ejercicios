@@ -9,6 +9,8 @@ interface InfoEjercicio {
 const EJERCICIOS: InfoEjercicio[] = [
   { numero: 1, titulo: 'Cambiar Color de Fondo', ruta: '/ejercicio-1' },
   { numero: 2, titulo: 'Contador de Clics', ruta: '/ejercicio-2' },
+  { numero: 3, titulo: 'Lista De Tarea', ruta: '/ejercicio-3' },
+  { numero: 4, titulo: 'Busqueda en Tiempo Real', ruta: '/ejercicio-4' },
 ];
 
 export function Home() {

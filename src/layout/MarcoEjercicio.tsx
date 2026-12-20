@@ -14,7 +14,7 @@ import { Link } from "react-router-dom";
             ← Volver al Inicio
            </Link>
 
-            <span>Ejercicio #{numero} </span>
+            <span className="p-2">Ejercicio #{numero} </span>
             <h2>{titulo}</h2>
             <p>{descripcion}</p>
             <div>
