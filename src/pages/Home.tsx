@@ -12,6 +12,7 @@ const EJERCICIOS: InfoEjercicio[] = [
   { numero: 3, titulo: 'Lista De Tarea', ruta: '/ejercicio-3' },
   { numero: 4, titulo: 'Busqueda en Tiempo Real', ruta: '/ejercicio-4' },
   { numero: 5, titulo: 'Calculadora basica', ruta: '/ejercicio-5' },
+  { numero: 6, titulo: 'Temporizador', ruta: '/ejercicio-6' },
 ];
 
 export function Home() {
