@@ -7,6 +7,7 @@ import { Lista } from './components/Lista';
 import { Buscador } from './components/Buscador';
 import { Calculadora } from './components/Calculadora';
 import { Temporizador } from './components/Temporizador';
+import { Generador } from './components/Generador';
 
 export function App() {
   return (
@@ -84,6 +85,18 @@ export function App() {
             descripcion='Crea una página con un temporizador que comience en 00:00:00. Incluye tres botones: “Iniciar”, “Pausar”
              y “Reiniciar”'>
               <Temporizador/>
+
+            </MarcoEjercicio>
+          }
+        />
+        <Route
+          path='/ejercicio-7'
+          element={
+            <MarcoEjercicio
+            numero={7}
+            titulo='Generador Password'
+            descripcion='Crea una página con un campo de entrada para especificar la longitud de una contraseña y un botón que diga “Generar contraseña”'>
+              <Generador/>
 
             </MarcoEjercicio>
           }
