@@ -5,6 +5,7 @@ import { Ejercicio1Fondo } from './components/Ejercicio1Fondo';
 import { Contador } from './components/Contador';
 import { Lista } from './components/Lista';
 import { Buscador } from './components/Buscador';
+import { Calculadora } from './components/Calculadora';
 
 export function App() {
   return (
@@ -53,10 +54,22 @@ export function App() {
           path='/ejercicio-4'
           element={
             <MarcoEjercicio
-            numero={3}
+            numero={4}
             titulo='Buscador en tiempo Real'
             descripcion='Realiza busqueda en tiempo real si recargar la pagina'>
               <Buscador/>
+
+            </MarcoEjercicio>
+          }
+        />
+        <Route
+          path='/ejercicio-5'
+          element={
+            <MarcoEjercicio
+            numero={5}
+            titulo='Calculadora'
+            descripcion='Calculadora Basica que realiza 4 operaciones , solo permite numeros'>
+              <Calculadora/>
 
             </MarcoEjercicio>
           }
