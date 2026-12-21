@@ -6,6 +6,7 @@ import { Contador } from './components/Contador';
 import { Lista } from './components/Lista';
 import { Buscador } from './components/Buscador';
 import { Calculadora } from './components/Calculadora';
+import { Temporizador } from './components/Temporizador';
 
 export function App() {
   return (
@@ -70,6 +71,19 @@ export function App() {
             titulo='Calculadora'
             descripcion='Calculadora Basica que realiza 4 operaciones , solo permite numeros'>
               <Calculadora/>
+
+            </MarcoEjercicio>
+          }
+        />
+        <Route
+          path='/ejercicio-6'
+          element={
+            <MarcoEjercicio
+            numero={6}
+            titulo='Temporizador'
+            descripcion='Crea una página con un temporizador que comience en 00:00:00. Incluye tres botones: “Iniciar”, “Pausar”
+             y “Reiniciar”'>
+              <Temporizador/>
 
             </MarcoEjercicio>
           }
