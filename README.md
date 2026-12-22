@@ -37,8 +37,7 @@ Evolución de mi colección de ejercicios de JavaScript puro hacia una arquitect
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com
-
+git clone https://github.com/jesusvillarroel/react-ts-ejercicios.git
 # 2. Entrar al directorio del proyecto
 cd react-ts-ejercicios
 
