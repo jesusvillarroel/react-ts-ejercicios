@@ -15,6 +15,7 @@ const EJERCICIOS: InfoEjercicio[] = [
   { numero: 6, titulo: 'Temporizador', ruta: '/ejercicio-6' },
   { numero: 7, titulo: 'Generador de Password', ruta: '/ejercicio-7' },
   { numero: 8, titulo: 'Contador de palabras y caracteres', ruta: '/ejercicio-8' },
+  { numero: 9, titulo: 'Lista de tareas (con persistencia)', ruta: '/ejercicio-9' },
 ];
 
 export function Home() {

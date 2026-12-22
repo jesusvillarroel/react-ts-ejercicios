@@ -9,6 +9,7 @@ import { Calculadora } from './components/Calculadora';
 import { Temporizador } from './components/Temporizador';
 import { Generador } from './components/Generador';
 import { ContadorPalabras } from './components/ContadorPalabras';
+import { ListaTareas } from './components/ListaTareas';
 
 export function App() {
   return (
@@ -111,6 +112,18 @@ export function App() {
             descripcion='Crea una página con un campo de texto donde el usuario pueda escribir un párrafo.'
             >
             <ContadorPalabras/>
+            </MarcoEjercicio>
+          }
+        />
+        <Route
+          path='/ejercicio-9'
+          element={
+            <MarcoEjercicio
+            numero={9}
+            titulo='Lista de Tareas usando persistencia'
+            descripcion='Crea una página con un campo de texto y un boton para agregar tarea,se podra alternar completada y eliminar.'
+            >
+             <ListaTareas/>
             </MarcoEjercicio>
           }
         />
