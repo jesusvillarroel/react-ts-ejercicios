@@ -8,6 +8,7 @@ import { Buscador } from './components/Buscador';
 import { Calculadora } from './components/Calculadora';
 import { Temporizador } from './components/Temporizador';
 import { Generador } from './components/Generador';
+import { ContadorPalabras } from './components/ContadorPalabras';
 
 export function App() {
   return (
@@ -98,6 +99,18 @@ export function App() {
             descripcion='Crea una página con un campo de entrada para especificar la longitud de una contraseña y un botón que diga “Generar contraseña”'>
               <Generador/>
 
+            </MarcoEjercicio>
+          }
+        />
+        <Route
+          path='/ejercicio-8'
+          element={
+            <MarcoEjercicio
+            numero={8}
+            titulo='Contador de palabras y caracteres'
+            descripcion='Crea una página con un campo de texto donde el usuario pueda escribir un párrafo.'
+            >
+            <ContadorPalabras/>
             </MarcoEjercicio>
           }
         />
